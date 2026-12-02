@@ -31,6 +31,7 @@ Key facts:
 - [Docsly in facts](https://getdocsly.app/facts.html): Short facts to quote, with the app icon and screenshots.
 - [Changelog](https://getdocsly.app/changelog.html): What each version of Docsly brought.
 - [Terms of use](https://getdocsly.app/terms.html): Which terms apply to Docsly: Apple’s or Google Play’s.
+- [About us](https://getdocsly.app/about.html): Who makes Docsly and what we promise.
 <!-- end of content pages -->
 
 ## Download

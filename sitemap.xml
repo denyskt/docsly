@@ -1983,8 +1983,383 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/about.html"/>
   </url>
-  <url><loc>https://getdocsly.app/ru/scenarios.html</loc>
+  <url><loc>https://getdocsly.app/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/ru/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/uk/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/de/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/es/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/fr/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/it/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/pt-pt/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/pt-br/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/pl/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/tr/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/ja/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/ko/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/zh/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/th/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/vi/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/id/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/hi/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdocsly.app/uk/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getdocsly.app/de/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdocsly.app/es/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getdocsly.app/fr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getdocsly.app/it/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://getdocsly.app/pt-pt/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getdocsly.app/pt-br/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://getdocsly.app/pl/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://getdocsly.app/tr/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getdocsly.app/ja/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getdocsly.app/ko/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getdocsly.app/zh/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://getdocsly.app/th/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://getdocsly.app/vi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://getdocsly.app/id/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/scenarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/scenarios.html"/>
   </url>
   <url><loc>https://getdocsly.app/help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/help/"/>

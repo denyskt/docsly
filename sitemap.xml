@@ -1983,6 +1983,9 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://getdocsly.app/hi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/about.html"/>
   </url>
+  <url><loc>https://getdocsly.app/ru/scenarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/scenarios.html"/>
+  </url>
   <url><loc>https://getdocsly.app/help/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/help/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/help/"/>

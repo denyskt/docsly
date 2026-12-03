@@ -39,3 +39,45 @@
 .dp-cta h2 { font-size: clamp(24px, 5vw, 34px); }
 .dp-cta p { font-size: 17px; }
 
+
+/* Scenarios («Docsly в жизни»): a wide page of full-width sections, from the 2026-12-03 prototype; its own breadcrumbs
+   rules are left out, the site's .crumbs above apply. */
+.scn-hero { padding: 28px 0 8px; }
+.scn-hero h1 { font-size: clamp(32px, 4.6vw, 52px); max-width: 18ch; }
+.scn-lead { margin-top: 14px; font-size: clamp(17px, 1.8vw, 20px); color: var(--text-2); max-width: 46ch; }
+.scn-note { display: inline-flex; gap: 8px; align-items: flex-start; margin-top: 14px; padding: 10px 14px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--line); font-size: 14.5px; color: var(--text-2); }
+.scn-note svg { width: 18px; height: 18px; flex: none; color: var(--accent); margin-top: 1px; }
+.scn-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.scn-nav a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); color: var(--text); font-weight: 600; font-size: 15px; box-shadow: var(--shadow); }
+.scn-nav a svg { width: 18px; height: 18px; color: var(--accent); }
+.scn-nav a:hover { text-decoration: none; border-color: var(--accent); }
+.scn { scroll-margin-top: 80px; }
+.scn-grid { display: grid; gap: 20px; align-items: stretch; }
+@media (min-width: 900px) { .scn-grid { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 28px; } .scn-grid.rev .scn-copy { order: 2; } }
+.scn-copy { display: grid; align-content: start; gap: 16px; padding-top: 8px; }
+.scn-tile { width: 52px; height: 52px; border-radius: 15px; margin: 0; }
+.scn-tile svg { width: 26px; height: 26px; }
+.scn-copy h2 { font-size: clamp(28px, 3.4vw, 40px); }
+.scn-sit { padding-left: 16px; border-left: 3px solid var(--tile); }
+.scn-sit p { margin-top: 6px; font-size: 17px; color: var(--text-2); }
+.scn-lab { font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--text-2); }
+.scn-lab.accent { color: var(--accent); }
+.scn-card { padding: clamp(22px, 3vw, 32px); border-radius: 26px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); display: grid; align-content: start; gap: 16px; }
+.scn-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.scn-list li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; font-size: 17px; }
+.sc-ok { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--tile); color: var(--accent); }
+.sc-ok svg { width: 14px; height: 14px; }
+.scn-links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.sc-link { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 10px; background: var(--tile); color: var(--accent); font-weight: 600; font-size: 14px; }
+.sc-link:hover { text-decoration: none; filter: brightness(.97); }
+.section.scn { padding-bottom: 56px; } .scn-hero + .scn { padding-top: 40px; }
+.scn-lead { max-width: 60ch; }
+.scn-val { justify-self: start; padding: 5px 12px; border-radius: 999px; background: var(--tile); color: var(--accent); font-size: 13px; font-weight: 700; }
+.scn-copy { gap: 14px; }
+.scn-relief { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; margin: 0;
+  padding: 14px 16px; border-radius: 16px; font-size: 16px; font-weight: 600; color: var(--text);
+  background: color-mix(in srgb, #34c759 11%, transparent); }
+.scn-relief svg { width: 26px; height: 26px; padding: 6px; border-radius: 50%; background: #34c759; color: #fff; }
+@media (prefers-color-scheme: dark) { .scn-relief { background: color-mix(in srgb, #34c759 16%, transparent); } }

@@ -1,5 +1,6 @@
 // Cloudflare Workers Builds deploys this repository as a static site: every push to main goes live,
-// every other branch gets a preview URL. There is no worker code; the repository root is the site.
+// other branches get a preview URL only while preview_urls is on. There is no worker code; the repository
+// root is the site.
 {
   "name": "docsly",
   "compatibility_date": "2026-11-01",
@@ -10,7 +11,8 @@
     "html_handling": "none"
   },
   // The site lives at getdocsly.app; a second copy at docsly.<account>.workers.dev is only a duplicate
-  // for search engines. Branch previews keep their own URLs (preview_urls).
+  // for search engines. Branch previews are off since 2026-12-04: every old preview was still served after its
+  // branch was deleted. Set preview_urls to true for the next preview, and back to false after it.
   "workers_dev": false,
-  "preview_urls": true
+  "preview_urls": false
 }

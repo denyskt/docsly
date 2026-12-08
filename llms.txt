@@ -10,7 +10,7 @@ Key facts:
 - Adding documents: camera scan, import from Photos and Files, "Save to Docsly" from another app's share menu.
 - Sharing: one document or a whole folder with its structure; a .docsly file another Docsly opens, optionally with a password.
 - Protection: PIN, Face ID, Touch ID or fingerprint; a second PIN opens a separate hidden vault; backups encrypted under a user passphrase, stored in the user's own cloud account or in a file. The passphrase cannot be recovered by anyone.
-- Docsly is not open source.
+- Open format: the Docsly app is not open source; its archive format is. The format's specification and a reader that opens a Docsly backup, export or .docsly file with nothing but its passphrase are published at https://github.com/DigitAll-LLC/docsly-archive, so documents can be taken out without the app.
 
 ## Pages
 

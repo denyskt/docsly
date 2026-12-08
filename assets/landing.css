@@ -1484,3 +1484,9 @@ h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
 /* The burger's own "summary" rules (44px square, 24px icon) also match this nested summary; undo them. */
 .burger .lang-sub > summary { width: auto; height: auto; display: flex; place-items: normal; align-items: center; }
 .burger .lang-sub > summary svg { width: 18px; height: 18px; }
+
+/* v18: обе кнопки сторов одной ширины — по более широкой («Google Play»), а не каждая по своему тексту */
+.stores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: fit-content; max-width: 100%; }
+.stores .sbtn, .hero .sbtn { justify-content: center; }
+.cta-card .stores { margin-inline: auto; }
+@media (max-width: 420px) { .stores { width: 100%; } }

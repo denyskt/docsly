@@ -7,6 +7,7 @@ Key facts:
 - Text recognition (Docsly 1.4): search documents by any word inside them; copy passport and ID fields (number, names, dates) in one tap, checked against the machine-readable zone; driving licences from the US, Canada and Europe are read too. Recognition runs on the device, offline, and the recognized text is stored encrypted.
 - Expiry reminders (Docsly 1.4): in the last month before a passport, ID card or driving licence expires, its card shows the days left, and Docsly reminds 30, 10 and 3 days before, on the day and the day after.
 - Organization: profiles for self, family and work; nested folders; tags by family member; favorites; photos, PDFs and video in the same folder; several photos as one document; photos to PDF.
+- Home-screen widgets (Docsly 1.7): two, on iPhone, iPad and Android — Recent documents (the last four opened) and My documents (up to four the user chooses). They show names and icons, never a picture of a document; names can be hidden on My documents. Opening a document from a widget asks for the app's PIN or biometrics when the app is protected.
 - Adding documents: camera scan, import from Photos and Files, "Save to Docsly" from another app's share menu.
 - Sharing: one document or a whole folder with its structure; a .docsly file another Docsly opens, optionally with a password.
 - Protection: PIN, Face ID, Touch ID or fingerprint; a second PIN opens a separate hidden vault; backups encrypted under a user passphrase, stored in the user's own cloud account or in a file. The passphrase cannot be recovered by anyone.
@@ -19,6 +20,7 @@ Key facts:
 - [How the encryption works](https://getdocsly.app/security.html): cipher, key storage and backup format
 - [Privacy policy](https://getdocsly.app/privacy.html)
 <!-- content pages: written by docs/site-pages/gen.py -->
+- [Document widgets for your home screen](https://getdocsly.app/features/widgets.html): Open a document from the home screen; the widget shows names and icons, never a picture.
 - [Send documents between Android and iPhone over Wi-Fi](https://getdocsly.app/features/wifi-transfer.html): From Android to iPhone and back, over your own Wi-Fi, with no server in between.
 - [Expiry reminders for passports and driving licences](https://getdocsly.app/features/expiry-reminders.html): A reminder before a passport, ID card or driving licence runs out.
 - [Text recognition and search inside documents](https://getdocsly.app/features/text-recognition.html): Find a document by any word inside it; recognition runs on the phone, offline.

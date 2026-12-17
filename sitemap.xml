@@ -381,6 +381,16 @@
   </url>
   <!-- end of home pages -->
   <!-- content pages: written by docs/site-pages/gen.py -->
+  <url><loc>https://getdocsly.app/features/widgets.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/features/widgets.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/features/widgets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/features/widgets.html"/>
+  </url>
+  <url><loc>https://getdocsly.app/ru/features/widgets.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/features/widgets.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/features/widgets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdocsly.app/features/widgets.html"/>
+  </url>
   <url><loc>https://getdocsly.app/features/wifi-transfer.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdocsly.app/features/wifi-transfer.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://getdocsly.app/ru/features/wifi-transfer.html"/>

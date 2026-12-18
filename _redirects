@@ -1,8 +1,9 @@
 # Serve the home page at / (html_handling "none" in wrangler.jsonc does not map / to index.html).
 / /index.html 200
-# Short store links printed in the footer: getdocsly.app/android and getdocsly.app/ios.
-/android https://play.google.com/store/apps/details?id=app.docsly.app 302
-/ios https://apps.apple.com/app/id6762974333 302
+# Short store links printed in the footer: getdocsly.app/android and getdocsly.app/ios. Both carry the campaign
+# web-shortlink (docs/site_store_links.py in the app repo holds the targets, docs/check-site.py compares).
+/android https://play.google.com/store/apps/details?id=app.docsly.app&referrer=utm_source%3Dgetdocsly.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-shortlink 302
+/ios https://apps.apple.com/app/id6762974333?pt=128457001&ct=web-shortlink&mt=8 302
 # Home pages in other languages: written by docs/site-i18n/gen.py.
 /ru/ /ru/index.html 200
 /ru /ru/ 301
